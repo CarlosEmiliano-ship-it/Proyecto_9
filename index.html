@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compañeros de vida</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <h1 class="logo">Mascotas</h1>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#info">Información</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <h2>Compañeros de vida</h2>
+        <p>Cuidados, curiosidades y amor por los animales domésticos.</p>
+        <a href="#contenido" class="btn">Ver contenido</a>
+      </div>
+    </section>
+
+    <section class="container cards-section" id="contenido">
+      <article class="card">
+        <h3>Cuidados</h3>
+        <p>Alimentación, higiene y visitas al veterinario.</p>
+      </article>
+
+      <article class="card">
+        <h3>Tipos</h3>
+        <p>Perros, gatos, aves, peces y otros animales de compañía.</p>
+      </article>
+
+      <article class="card">
+        <h3>Beneficios</h3>
+        <p>Brindan alegría, compañía y apoyo emocional.</p>
+      </article>
+    </section>
+
+    <section class="container info-section" id="info">
+      <h2>Más información</h2>
+      <p>Las mascotas forman parte de la familia y necesitan atención responsable para vivir sanas y felices.</p>
+    </section>
+  </main>
+  <section class="contenedor seccion-formulario">
+  <h2>Formulario de contacto</h2>
+
+  <form>
+    <table class="tabla-formulario">
+      <tr>
+        <td><label for="nombre">Nombre:</label></td>
+        <td><input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre"></td>
+      </tr>
+
+      <tr>
+        <td><label for="correo">Correo:</label></td>
+        <td><input type="email" id="correo" name="correo" placeholder="Escribe tu correo"></td>
+      </tr>
+
+      <tr>
+        <td><label for="tema">Tema:</label></td>
+        <td><input type="text" id="tema" name="tema" placeholder="Tema del mensaje"></td>
+      </tr>
+
+      <tr>
+        <td><label for="mensaje">Mensaje:</label></td>
+        <td><textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea></td>
+      </tr>
+
+      <tr>
+        <td colspan="2" class="boton-centro">
+          <button type="submit" class="boton-formulario">Enviar</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+</section>
+
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <p>&copy; 2026 Mascotas. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
